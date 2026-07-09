@@ -1,0 +1,155 @@
+{
+  "files": [
+    {
+      "name": "config.json",
+      "url": "https://github.com/k0ala894/amalia-model-mirror/releases/download/model-v1/config.json",
+      "sha256": "829cf4e7a61d6d9c2af27a2c6d06d61eaa9edb4bec86f48f7aa538478ddc3a11"
+    },
+    {
+      "name": "tokenizer.json",
+      "url": "https://github.com/k0ala894/amalia-model-mirror/releases/download/model-v1/tokenizer.json",
+      "sha256": "e865a694fc86c4de3caf10fa92690055c45495965268b7078b0ea05caff24134"
+    },
+    {
+      "name": "tokenizer_config.json",
+      "url": "https://github.com/k0ala894/amalia-model-mirror/releases/download/model-v1/tokenizer_config.json",
+      "sha256": "aabd38c9219e83084a10cec198009f514619e1303aec256c7258a563a28bc5a3"
+    },
+    {
+      "name": "chat_template.jinja",
+      "url": "https://github.com/k0ala894/amalia-model-mirror/releases/download/model-v1/chat_template.jinja",
+      "sha256": "92d6c0ca6a0428fe36ad35ccaecea166289ab715145d34523d0dca9797149d95"
+    }
+  ],
+  "chunkedFile": {
+    "name": "model.safetensors",
+    "chunks": [
+      {
+        "index": 0,
+        "url": "https://github.com/k0ala894/amalia-model-mirror/releases/download/model-v1/model.safetensors.part_aa",
+        "sha256": "5709914cb9cddbdc87e67f6edc495bbe10875031f82ba91b1719a73d535849f5"
+      },
+      {
+        "index": 1,
+        "url": "https://github.com/k0ala894/amalia-model-mirror/releases/download/model-v1/model.safetensors.part_ab",
+        "sha256": "68d83f3fea1b48933acbbdbfd4c8b8e90dc1c928006dea3582f70a70d4f2fa6c"
+      },
+      {
+        "index": 2,
+        "url": "https://github.com/k0ala894/amalia-model-mirror/releases/download/model-v1/model.safetensors.part_ac",
+        "sha256": "4811723e09226b2e39bacbfdbf268c1565070adc0dc48032b495a177bb58b7b6"
+      },
+      {
+        "index": 3,
+        "url": "https://github.com/k0ala894/amalia-model-mirror/releases/download/model-v1/model.safetensors.part_ad",
+        "sha256": "843cef984d7f511b7a0c3425a7aa2ac5e25e33186035b7f1b548bfcbd6ad1db7"
+      },
+      {
+        "index": 4,
+        "url": "https://github.com/k0ala894/amalia-model-mirror/releases/download/model-v1/model.safetensors.part_ae",
+        "sha256": "158b37cd57f87b0f8994fdf49c5f816ff7f2f2aa65d4593224e5ebad5061586f"
+      },
+      {
+        "index": 5,
+        "url": "https://github.com/k0ala894/amalia-model-mirror/releases/download/model-v1/model.safetensors.part_af",
+        "sha256": "d691425ecae1aa299aa8fa4d97812fbe5c1e245259a6da4f22f0d01d46c2e624"
+      },
+      {
+        "index": 6,
+        "url": "https://github.com/k0ala894/amalia-model-mirror/releases/download/model-v1/model.safetensors.part_ag",
+        "sha256": "ac4b4026075d63579926d4df10ae93f313875e1d174f647c63d990dd449f5d3c"
+      },
+      {
+        "index": 7,
+        "url": "https://github.com/k0ala894/amalia-model-mirror/releases/download/model-v1/model.safetensors.part_ah",
+        "sha256": "5225499304428ea69c9d4e61d0339a4bf65404ce5bb936841a70dc696cd1f494"
+      },
+      {
+        "index": 8,
+        "url": "https://github.com/k0ala894/amalia-model-mirror/releases/download/model-v1/model.safetensors.part_ai",
+        "sha256": "825d168a082cb44bed298cfc92d572958f4ee0d96dbe1c748ca29e619fbb4345"
+      },
+      {
+        "index": 9,
+        "url": "https://github.com/k0ala894/amalia-model-mirror/releases/download/model-v1/model.safetensors.part_aj",
+        "sha256": "f7d99e40dc6002b4a360a7b16817f00c5475ce84067633fea14ae467102ac013"
+      },
+      {
+        "index": 10,
+        "url": "https://github.com/k0ala894/amalia-model-mirror/releases/download/model-v1/model.safetensors.part_ak",
+        "sha256": "182c653e8722f0168248089025817ea917a07f7486e9e5b13f3e9d24827bcf8a"
+      },
+      {
+        "index": 11,
+        "url": "https://github.com/k0ala894/amalia-model-mirror/releases/download/model-v1/model.safetensors.part_al",
+        "sha256": "dbad6ff3b23af58cffbc8f6fe08f7c856fc016395dc9b7d09d3da834f40a053f"
+      },
+      {
+        "index": 12,
+        "url": "https://github.com/k0ala894/amalia-model-mirror/releases/download/model-v1/model.safetensors.part_am",
+        "sha256": "668579d2305d1d0fe6756d52bb9623dba246c8814202978d6d1937910a869dc5"
+      },
+      {
+        "index": 13,
+        "url": "https://github.com/k0ala894/amalia-model-mirror/releases/download/model-v1/model.safetensors.part_an",
+        "sha256": "e9c511b05bd690cfd18011b1f5a1c6f03dfc1423f55bef3a5ad1ee7f0a8bd1b8"
+      },
+      {
+        "index": 14,
+        "url": "https://github.com/k0ala894/amalia-model-mirror/releases/download/model-v1/model.safetensors.part_ao",
+        "sha256": "86afddf2dd4c2c5fcb82b917cae0b38985f02f059db877109f1d34be081d1ff3"
+      },
+      {
+        "index": 15,
+        "url": "https://github.com/k0ala894/amalia-model-mirror/releases/download/model-v1/model.safetensors.part_ap",
+        "sha256": "3fa7f6fe9b76e1b7937a42000ee85cebc3397f9f986e08b09c9c3caf750245ab"
+      },
+      {
+        "index": 16,
+        "url": "https://github.com/k0ala894/amalia-model-mirror/releases/download/model-v1/model.safetensors.part_aq",
+        "sha256": "830e9d142bddcf3de8c9ccffb1ba5922f15d06048d07142a4d54591269b4e247"
+      },
+      {
+        "index": 17,
+        "url": "https://github.com/k0ala894/amalia-model-mirror/releases/download/model-v1/model.safetensors.part_ar",
+        "sha256": "bef83a00212e8a0a9c3fbb5d767f79dcbb6ef37b51650e09c921871f7cc4974e"
+      },
+      {
+        "index": 18,
+        "url": "https://github.com/k0ala894/amalia-model-mirror/releases/download/model-v1/model.safetensors.part_as",
+        "sha256": "71075e1069f68e9bc9b0b876df1da562add685f7f7e4ca06f816f429bf8f0b98"
+      },
+      {
+        "index": 19,
+        "url": "https://github.com/k0ala894/amalia-model-mirror/releases/download/model-v1/model.safetensors.part_at",
+        "sha256": "6fa9f2d3280a550a908d74c43cf6d56903f9f3a3eca2a63e951f74e0f15e1e2c"
+      },
+      {
+        "index": 20,
+        "url": "https://github.com/k0ala894/amalia-model-mirror/releases/download/model-v1/model.safetensors.part_au",
+        "sha256": "41c01c8db441ef6d66aa982131825c357a57754dafb662d935af518de2df8410"
+      },
+      {
+        "index": 21,
+        "url": "https://github.com/k0ala894/amalia-model-mirror/releases/download/model-v1/model.safetensors.part_av",
+        "sha256": "187d5c1c37e08404791e8977739c0a93df24e0df3f93d3af0077f5e73faa6e8e"
+      },
+      {
+        "index": 22,
+        "url": "https://github.com/k0ala894/amalia-model-mirror/releases/download/model-v1/model.safetensors.part_aw",
+        "sha256": "546a88b08399d7ee1f2f4f1dd38592e1c1d61b08d88b40efc935aa4a3d12609a"
+      },
+      {
+        "index": 23,
+        "url": "https://github.com/k0ala894/amalia-model-mirror/releases/download/model-v1/model.safetensors.part_ax",
+        "sha256": "689edf7abd53074296e12871b99736faeef8b883e05a58336030facb25a4966a"
+      },
+      {
+        "index": 24,
+        "url": "https://github.com/k0ala894/amalia-model-mirror/releases/download/model-v1/model.safetensors.part_ay",
+        "sha256": "3efb3517e3829dd6cc924aa3f17d2a1b45d507ff0af551ce05fc76d68d921347"
+      }
+    ],
+    "sha256": "48d7f195aae727340c8e1de887ff3953af58ddf7f3a8900dede7bfa47b80e48f"
+  }
+}
